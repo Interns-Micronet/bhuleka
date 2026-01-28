@@ -1,6 +1,3 @@
-import multiprocessing
-multiprocessing.freeze_support()
-
 
 import streamlit as st
 import pandas as pd
@@ -325,3 +322,4 @@ else:
 #     window = BhulekhApp()
 #     window.show()
 #     sys.exit(app.exec_())
+
